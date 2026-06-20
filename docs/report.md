@@ -15,3 +15,6 @@
 data/tasks.txt, а src/main.py выводит их в консоль. Настроены папки
 src, data, docs, tests, assets и базовая документация.
 5. docs: update usage information
+6. chore: add gitignore
+7. docs: update usage information
+8. chore: replace instruction with history notes
