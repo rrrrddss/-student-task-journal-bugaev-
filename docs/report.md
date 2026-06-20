@@ -14,3 +14,4 @@
 Создан консольный журнал задач: модуль src/helpers.py читает задачи из
 data/tasks.txt, а src/main.py выводит их в консоль. Настроены папки
 src, data, docs, tests, assets и базовая документация.
+5. docs: update usage information
